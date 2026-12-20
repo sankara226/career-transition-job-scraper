@@ -5242,3 +5242,21 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-19T20:48:23,"ai, data scientist, data science",dbt,1,11.1,9
 2026-12-19T20:48:23,"ai, data scientist, data science",agile,1,11.1,9
 2026-12-19T20:48:23,"ai, data scientist, data science",project management,1,11.1,9
+2026-12-20T03:17:57,"ai, data scientist, data science",communication,5,62.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",leadership,5,62.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",excel,2,25.0,8
+2026-12-20T03:17:57,"ai, data scientist, data science",machine learning,2,25.0,8
+2026-12-20T03:17:57,"ai, data scientist, data science",sql,2,25.0,8
+2026-12-20T03:17:57,"ai, data scientist, data science",python,2,25.0,8
+2026-12-20T03:17:57,"ai, data scientist, data science",collaboration,2,25.0,8
+2026-12-20T03:17:57,"ai, data scientist, data science",llm,2,25.0,8
+2026-12-20T03:17:57,"ai, data scientist, data science",ci/cd,1,12.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",stakeholder management,1,12.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",google cloud,1,12.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",kubernetes,1,12.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",airflow,1,12.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",causal inference,1,12.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",databricks,1,12.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",dbt,1,12.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",agile,1,12.5,8
+2026-12-20T03:17:57,"ai, data scientist, data science",project management,1,12.5,8
