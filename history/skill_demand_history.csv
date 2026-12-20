@@ -5260,3 +5260,22 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-20T03:17:57,"ai, data scientist, data science",dbt,1,12.5,8
 2026-12-20T03:17:57,"ai, data scientist, data science",agile,1,12.5,8
 2026-12-20T03:17:57,"ai, data scientist, data science",project management,1,12.5,8
+2026-12-20T11:29:51,"ai, data scientist, data science",communication,6,60.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",leadership,5,50.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",llm,3,30.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",python,3,30.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",collaboration,3,30.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",kubernetes,2,20.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",agile,2,20.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",excel,2,20.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",machine learning,2,20.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",sql,2,20.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",a/b testing,1,10.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",ci/cd,1,10.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",stakeholder management,1,10.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",google cloud,1,10.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",airflow,1,10.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",causal inference,1,10.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",databricks,1,10.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",dbt,1,10.0,10
+2026-12-20T11:29:51,"ai, data scientist, data science",project management,1,10.0,10
