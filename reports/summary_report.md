@@ -2,9 +2,9 @@
 
 
 
-_Generated: 2026-12-20T11:29:52_
+_Generated: 2026-12-20T16:40:55_
 
-_Based on 425 accumulated run(s)_
+_Based on 426 accumulated run(s)_
 
 
 
@@ -12,25 +12,25 @@ _Based on 425 accumulated run(s)_
 
 | skill                  |   count |   percent_of_postings |
 |:-----------------------|--------:|----------------------:|
-| communication          |       6 |                    60 |
-| leadership             |       5 |                    50 |
-| llm                    |       3 |                    30 |
-| python                 |       3 |                    30 |
-| collaboration          |       3 |                    30 |
-| kubernetes             |       2 |                    20 |
-| agile                  |       2 |                    20 |
-| excel                  |       2 |                    20 |
-| machine learning       |       2 |                    20 |
-| sql                    |       2 |                    20 |
-| a/b testing            |       1 |                    10 |
-| ci/cd                  |       1 |                    10 |
-| stakeholder management |       1 |                    10 |
-| google cloud           |       1 |                    10 |
-| airflow                |       1 |                    10 |
-| causal inference       |       1 |                    10 |
-| databricks             |       1 |                    10 |
-| dbt                    |       1 |                    10 |
-| project management     |       1 |                    10 |
+| communication          |       6 |                  66.7 |
+| leadership             |       5 |                  55.6 |
+| llm                    |       3 |                  33.3 |
+| python                 |       3 |                  33.3 |
+| collaboration          |       3 |                  33.3 |
+| kubernetes             |       2 |                  22.2 |
+| agile                  |       2 |                  22.2 |
+| excel                  |       2 |                  22.2 |
+| machine learning       |       2 |                  22.2 |
+| sql                    |       2 |                  22.2 |
+| a/b testing            |       1 |                  11.1 |
+| ci/cd                  |       1 |                  11.1 |
+| stakeholder management |       1 |                  11.1 |
+| google cloud           |       1 |                  11.1 |
+| airflow                |       1 |                  11.1 |
+| causal inference       |       1 |                  11.1 |
+| databricks             |       1 |                  11.1 |
+| dbt                    |       1 |                  11.1 |
+| project management     |       1 |                  11.1 |
 
 
 
@@ -119,35 +119,31 @@ _No data._
 | llm         |       1 |                   100 |
 | python      |       1 |                   100 |
 
-### Staff Engineer AI Native Commerce
-
-_No data._
-
 
 
 ## Skill Gap Analysis
 
 | skill                  |   count |   percent_of_postings | already_have   |
 |:-----------------------|--------:|----------------------:|:---------------|
-| communication          |       6 |                    60 | False          |
-| leadership             |       5 |                    50 | False          |
-| llm                    |       3 |                    30 | False          |
-| python                 |       3 |                    30 | False          |
-| collaboration          |       3 |                    30 | False          |
-| kubernetes             |       2 |                    20 | False          |
-| agile                  |       2 |                    20 | False          |
-| excel                  |       2 |                    20 | False          |
-| machine learning       |       2 |                    20 | False          |
-| sql                    |       2 |                    20 | False          |
-| a/b testing            |       1 |                    10 | False          |
-| ci/cd                  |       1 |                    10 | False          |
-| stakeholder management |       1 |                    10 | False          |
-| google cloud           |       1 |                    10 | False          |
-| airflow                |       1 |                    10 | False          |
-| causal inference       |       1 |                    10 | False          |
-| databricks             |       1 |                    10 | False          |
-| dbt                    |       1 |                    10 | False          |
-| project management     |       1 |                    10 | False          |
+| communication          |       6 |                  66.7 | False          |
+| leadership             |       5 |                  55.6 | False          |
+| llm                    |       3 |                  33.3 | False          |
+| python                 |       3 |                  33.3 | False          |
+| collaboration          |       3 |                  33.3 | False          |
+| kubernetes             |       2 |                  22.2 | False          |
+| agile                  |       2 |                  22.2 | False          |
+| excel                  |       2 |                  22.2 | False          |
+| machine learning       |       2 |                  22.2 | False          |
+| sql                    |       2 |                  22.2 | False          |
+| a/b testing            |       1 |                  11.1 | False          |
+| ci/cd                  |       1 |                  11.1 | False          |
+| stakeholder management |       1 |                  11.1 | False          |
+| google cloud           |       1 |                  11.1 | False          |
+| airflow                |       1 |                  11.1 | False          |
+| causal inference       |       1 |                  11.1 | False          |
+| databricks             |       1 |                  11.1 | False          |
+| dbt                    |       1 |                  11.1 | False          |
+| project management     |       1 |                  11.1 | False          |
 
 
 
@@ -155,19 +151,19 @@ _No data._
 
 |   priority | skill            |   demand_percent | category              | suggested_resource                                                              |
 |-----------:|:-----------------|-----------------:|:----------------------|:--------------------------------------------------------------------------------|
-|          1 | communication    |               60 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          2 | leadership       |               50 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          3 | llm              |               30 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|          4 | python           |               30 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
-|          5 | collaboration    |               30 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          6 | kubernetes       |               20 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|          7 | agile            |               20 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          8 | excel            |               20 | visualization_bi      | Recreate dashboards from public datasets to build a portfolio.                  |
-|          9 | machine learning |               20 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|         10 | sql              |               20 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
+|          1 | communication    |             66.7 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          2 | leadership       |             55.6 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          3 | llm              |             33.3 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|          4 | python           |             33.3 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
+|          5 | collaboration    |             33.3 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          6 | kubernetes       |             22.2 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|          7 | agile            |             22.2 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          8 | excel            |             22.2 | visualization_bi      | Recreate dashboards from public datasets to build a portfolio.                  |
+|          9 | machine learning |             22.2 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|         10 | sql              |             22.2 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
 
 
 
 ## Historical Trend
 
-Skill demand over time (last 425 run(s)): `/home/runner/work/career-transition-job-scraper/career-transition-job-scraper/history/figures/skill_demand_trend.png`
+Skill demand over time (last 426 run(s)): `/home/runner/work/career-transition-job-scraper/career-transition-job-scraper/history/figures/skill_demand_trend.png`
