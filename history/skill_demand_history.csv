@@ -5507,3 +5507,23 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-24T04:36:55,"ai, data scientist, data science",azure,1,11.1,9
 2026-12-24T04:36:55,"ai, data scientist, data science",bayesian,1,11.1,9
 2026-12-24T04:36:55,"ai, data scientist, data science",bigquery,1,11.1,9
+2026-12-24T13:05:58,"ai, data scientist, data science",leadership,7,70.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",machine learning,4,40.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",collaboration,4,40.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",python,4,40.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",communication,4,40.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",google cloud,3,30.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",sql,3,30.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",statistics,3,30.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",llm,3,30.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",causal inference,2,20.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",generative ai,2,20.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",mlops,2,20.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",pandas,2,20.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",tableau,2,20.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",kubernetes,2,20.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",agile,1,10.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",aws,1,10.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",azure,1,10.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",bayesian,1,10.0,10
+2026-12-24T13:05:58,"ai, data scientist, data science",bigquery,1,10.0,10
