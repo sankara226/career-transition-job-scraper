@@ -2,9 +2,9 @@
 
 
 
-_Generated: 2026-12-24T22:25:45_
+_Generated: 2026-12-25T04:17:00_
 
-_Based on 439 accumulated run(s)_
+_Based on 440 accumulated run(s)_
 
 
 
@@ -12,24 +12,24 @@ _Based on 439 accumulated run(s)_
 
 | skill                  |   count |   percent_of_postings |
 |:-----------------------|--------:|----------------------:|
-| leadership             |       5 |                  62.5 |
-| communication          |       4 |                  50   |
-| collaboration          |       3 |                  37.5 |
-| llm                    |       3 |                  37.5 |
-| machine learning       |       2 |                  25   |
-| python                 |       2 |                  25   |
-| sql                    |       2 |                  25   |
-| statistics             |       2 |                  25   |
-| google cloud           |       1 |                  12.5 |
-| kubernetes             |       1 |                  12.5 |
-| pandas                 |       1 |                  12.5 |
-| regression             |       1 |                  12.5 |
-| snowflake              |       1 |                  12.5 |
-| tableau                |       1 |                  12.5 |
-| generative ai          |       1 |                  12.5 |
-| mlops                  |       1 |                  12.5 |
-| stakeholder management |       1 |                  12.5 |
-| deep learning          |       1 |                  12.5 |
+| leadership             |       4 |                  57.1 |
+| collaboration          |       3 |                  42.9 |
+| llm                    |       3 |                  42.9 |
+| communication          |       3 |                  42.9 |
+| machine learning       |       2 |                  28.6 |
+| python                 |       2 |                  28.6 |
+| sql                    |       2 |                  28.6 |
+| google cloud           |       1 |                  14.3 |
+| kubernetes             |       1 |                  14.3 |
+| pandas                 |       1 |                  14.3 |
+| regression             |       1 |                  14.3 |
+| snowflake              |       1 |                  14.3 |
+| statistics             |       1 |                  14.3 |
+| tableau                |       1 |                  14.3 |
+| generative ai          |       1 |                  14.3 |
+| mlops                  |       1 |                  14.3 |
+| stakeholder management |       1 |                  14.3 |
+| deep learning          |       1 |                  14.3 |
 
 
 
@@ -70,14 +70,6 @@ _No data._
 | snowflake     |       1 |                   100 |
 | sql           |       1 |                   100 |
 
-### Senior Manager, Product Design - AI
-
-| skill         |   count |   percent_of_postings |
-|:--------------|--------:|----------------------:|
-| communication |       1 |                   100 |
-| leadership    |       1 |                   100 |
-| statistics    |       1 |                   100 |
-
 ### Sr. Data Scientist II, Applied AI/ML (Remote)
 
 | skill            |   count |   percent_of_postings |
@@ -111,24 +103,24 @@ _No data._
 
 | skill                  |   count |   percent_of_postings | already_have   |
 |:-----------------------|--------:|----------------------:|:---------------|
-| leadership             |       5 |                  62.5 | False          |
-| communication          |       4 |                  50   | False          |
-| collaboration          |       3 |                  37.5 | False          |
-| llm                    |       3 |                  37.5 | False          |
-| machine learning       |       2 |                  25   | False          |
-| python                 |       2 |                  25   | False          |
-| sql                    |       2 |                  25   | False          |
-| statistics             |       2 |                  25   | False          |
-| google cloud           |       1 |                  12.5 | False          |
-| kubernetes             |       1 |                  12.5 | False          |
-| pandas                 |       1 |                  12.5 | False          |
-| regression             |       1 |                  12.5 | False          |
-| snowflake              |       1 |                  12.5 | False          |
-| tableau                |       1 |                  12.5 | False          |
-| generative ai          |       1 |                  12.5 | False          |
-| mlops                  |       1 |                  12.5 | False          |
-| stakeholder management |       1 |                  12.5 | False          |
-| deep learning          |       1 |                  12.5 | False          |
+| leadership             |       4 |                  57.1 | False          |
+| collaboration          |       3 |                  42.9 | False          |
+| llm                    |       3 |                  42.9 | False          |
+| communication          |       3 |                  42.9 | False          |
+| machine learning       |       2 |                  28.6 | False          |
+| python                 |       2 |                  28.6 | False          |
+| sql                    |       2 |                  28.6 | False          |
+| google cloud           |       1 |                  14.3 | False          |
+| kubernetes             |       1 |                  14.3 | False          |
+| pandas                 |       1 |                  14.3 | False          |
+| regression             |       1 |                  14.3 | False          |
+| snowflake              |       1 |                  14.3 | False          |
+| statistics             |       1 |                  14.3 | False          |
+| tableau                |       1 |                  14.3 | False          |
+| generative ai          |       1 |                  14.3 | False          |
+| mlops                  |       1 |                  14.3 | False          |
+| stakeholder management |       1 |                  14.3 | False          |
+| deep learning          |       1 |                  14.3 | False          |
 
 
 
@@ -136,19 +128,19 @@ _No data._
 
 |   priority | skill            |   demand_percent | category              | suggested_resource                                                              |
 |-----------:|:-----------------|-----------------:|:----------------------|:--------------------------------------------------------------------------------|
-|          1 | leadership       |             62.5 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          2 | communication    |             50   | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          3 | collaboration    |             37.5 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          4 | llm              |             37.5 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|          5 | machine learning |             25   | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|          6 | python           |             25   | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
-|          7 | sql              |             25   | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
-|          8 | statistics       |             25   | statistics            | Applied statistics course + practice designing/analyzing real experiments.      |
-|          9 | google cloud     |             12.5 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|         10 | kubernetes       |             12.5 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|          1 | leadership       |             57.1 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          2 | collaboration    |             42.9 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          3 | llm              |             42.9 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|          4 | communication    |             42.9 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          5 | machine learning |             28.6 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|          6 | python           |             28.6 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
+|          7 | sql              |             28.6 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
+|          8 | google cloud     |             14.3 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          9 | kubernetes       |             14.3 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|         10 | pandas           |             14.3 | data_libraries        | Hands-on notebooks (Kaggle Learn, library official tutorials).                  |
 
 
 
 ## Historical Trend
 
-Skill demand over time (last 439 run(s)): `/home/runner/work/career-transition-job-scraper/career-transition-job-scraper/history/figures/skill_demand_trend.png`
+Skill demand over time (last 440 run(s)): `/home/runner/work/career-transition-job-scraper/career-transition-job-scraper/history/figures/skill_demand_trend.png`
