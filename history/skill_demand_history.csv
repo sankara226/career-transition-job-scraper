@@ -5663,3 +5663,23 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-26T21:17:46,"ai, data scientist, data science",google cloud,1,12.5,8
 2026-12-26T21:17:46,"ai, data scientist, data science",kubernetes,1,12.5,8
 2026-12-26T21:17:46,"ai, data scientist, data science",pandas,1,12.5,8
+2026-12-27T03:55:06,"ai, data scientist, data science",leadership,5,55.6,9
+2026-12-27T03:55:06,"ai, data scientist, data science",collaboration,4,44.4,9
+2026-12-27T03:55:06,"ai, data scientist, data science",llm,4,44.4,9
+2026-12-27T03:55:06,"ai, data scientist, data science",communication,4,44.4,9
+2026-12-27T03:55:06,"ai, data scientist, data science",python,3,33.3,9
+2026-12-27T03:55:06,"ai, data scientist, data science",machine learning,3,33.3,9
+2026-12-27T03:55:06,"ai, data scientist, data science",aws,2,22.2,9
+2026-12-27T03:55:06,"ai, data scientist, data science",ci/cd,2,22.2,9
+2026-12-27T03:55:06,"ai, data scientist, data science",azure,2,22.2,9
+2026-12-27T03:55:06,"ai, data scientist, data science",mlops,2,22.2,9
+2026-12-27T03:55:06,"ai, data scientist, data science",regression,2,22.2,9
+2026-12-27T03:55:06,"ai, data scientist, data science",sql,2,22.2,9
+2026-12-27T03:55:06,"ai, data scientist, data science",agile,1,11.1,9
+2026-12-27T03:55:06,"ai, data scientist, data science",excel,1,11.1,9
+2026-12-27T03:55:06,"ai, data scientist, data science",docker,1,11.1,9
+2026-12-27T03:55:06,"ai, data scientist, data science",gcp,1,11.1,9
+2026-12-27T03:55:06,"ai, data scientist, data science",xgboost,1,11.1,9
+2026-12-27T03:55:06,"ai, data scientist, data science",google cloud,1,11.1,9
+2026-12-27T03:55:06,"ai, data scientist, data science",kubernetes,1,11.1,9
+2026-12-27T03:55:06,"ai, data scientist, data science",pandas,1,11.1,9
