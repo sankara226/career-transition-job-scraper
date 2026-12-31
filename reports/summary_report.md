@@ -2,9 +2,9 @@
 
 
 
-_Generated: 2026-12-31T04:45:12_
+_Generated: 2026-12-31T13:47:46_
 
-_Based on 457 accumulated run(s)_
+_Based on 458 accumulated run(s)_
 
 
 
@@ -12,25 +12,23 @@ _Based on 457 accumulated run(s)_
 
 | skill            |   count |   percent_of_postings |
 |:-----------------|--------:|----------------------:|
-| llm              |       4 |                  50   |
-| machine learning |       3 |                  37.5 |
-| collaboration    |       3 |                  37.5 |
-| aws              |       3 |                  37.5 |
-| leadership       |       3 |                  37.5 |
-| kubernetes       |       2 |                  25   |
-| docker           |       2 |                  25   |
-| python           |       2 |                  25   |
-| ci/cd            |       2 |                  25   |
-| agile            |       1 |                  12.5 |
-| java             |       1 |                  12.5 |
-| javascript       |       1 |                  12.5 |
-| azure            |       1 |                  12.5 |
-| gcp              |       1 |                  12.5 |
-| mlops            |       1 |                  12.5 |
-| regression       |       1 |                  12.5 |
-| xgboost          |       1 |                  12.5 |
-| communication    |       1 |                  12.5 |
-| sql              |       1 |                  12.5 |
+| llm              |       4 |                  57.1 |
+| machine learning |       3 |                  42.9 |
+| collaboration    |       3 |                  42.9 |
+| aws              |       3 |                  42.9 |
+| leadership       |       3 |                  42.9 |
+| kubernetes       |       2 |                  28.6 |
+| docker           |       2 |                  28.6 |
+| python           |       2 |                  28.6 |
+| ci/cd            |       2 |                  28.6 |
+| agile            |       1 |                  14.3 |
+| java             |       1 |                  14.3 |
+| javascript       |       1 |                  14.3 |
+| azure            |       1 |                  14.3 |
+| gcp              |       1 |                  14.3 |
+| mlops            |       1 |                  14.3 |
+| regression       |       1 |                  14.3 |
+| xgboost          |       1 |                  14.3 |
 
 
 
@@ -54,13 +52,6 @@ _Based on 457 accumulated run(s)_
 ### Audit/Accounting AI Solutions Specialist
 
 _No data._
-
-### Manager, AI Implementation (Firm Library & Integrations)
-
-| skill         |   count |   percent_of_postings |
-|:--------------|--------:|----------------------:|
-| communication |       1 |                   100 |
-| sql           |       1 |                   100 |
 
 ### Product Manager - AI Inference & Model Serving
 
@@ -115,25 +106,23 @@ _No data._
 
 | skill            |   count |   percent_of_postings | already_have   |
 |:-----------------|--------:|----------------------:|:---------------|
-| llm              |       4 |                  50   | False          |
-| machine learning |       3 |                  37.5 | False          |
-| collaboration    |       3 |                  37.5 | False          |
-| aws              |       3 |                  37.5 | False          |
-| leadership       |       3 |                  37.5 | False          |
-| kubernetes       |       2 |                  25   | False          |
-| docker           |       2 |                  25   | False          |
-| python           |       2 |                  25   | False          |
-| ci/cd            |       2 |                  25   | False          |
-| agile            |       1 |                  12.5 | False          |
-| java             |       1 |                  12.5 | False          |
-| javascript       |       1 |                  12.5 | False          |
-| azure            |       1 |                  12.5 | False          |
-| gcp              |       1 |                  12.5 | False          |
-| mlops            |       1 |                  12.5 | False          |
-| regression       |       1 |                  12.5 | False          |
-| xgboost          |       1 |                  12.5 | False          |
-| communication    |       1 |                  12.5 | False          |
-| sql              |       1 |                  12.5 | False          |
+| llm              |       4 |                  57.1 | False          |
+| machine learning |       3 |                  42.9 | False          |
+| collaboration    |       3 |                  42.9 | False          |
+| aws              |       3 |                  42.9 | False          |
+| leadership       |       3 |                  42.9 | False          |
+| kubernetes       |       2 |                  28.6 | False          |
+| docker           |       2 |                  28.6 | False          |
+| python           |       2 |                  28.6 | False          |
+| ci/cd            |       2 |                  28.6 | False          |
+| agile            |       1 |                  14.3 | False          |
+| java             |       1 |                  14.3 | False          |
+| javascript       |       1 |                  14.3 | False          |
+| azure            |       1 |                  14.3 | False          |
+| gcp              |       1 |                  14.3 | False          |
+| mlops            |       1 |                  14.3 | False          |
+| regression       |       1 |                  14.3 | False          |
+| xgboost          |       1 |                  14.3 | False          |
 
 
 
@@ -141,19 +130,19 @@ _No data._
 
 |   priority | skill            |   demand_percent | category              | suggested_resource                                                              |
 |-----------:|:-----------------|-----------------:|:----------------------|:--------------------------------------------------------------------------------|
-|          1 | llm              |             50   | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|          2 | machine learning |             37.5 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|          3 | collaboration    |             37.5 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          4 | aws              |             37.5 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          5 | leadership       |             37.5 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          6 | kubernetes       |             25   | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|          7 | docker           |             25   | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|          8 | python           |             25   | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
-|          9 | ci/cd            |             25   | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|         10 | agile            |             12.5 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          1 | llm              |             57.1 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|          2 | machine learning |             42.9 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|          3 | collaboration    |             42.9 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          4 | aws              |             42.9 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          5 | leadership       |             42.9 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          6 | kubernetes       |             28.6 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|          7 | docker           |             28.6 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|          8 | python           |             28.6 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
+|          9 | ci/cd            |             28.6 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|         10 | agile            |             14.3 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
 
 
 
 ## Historical Trend
 
-Skill demand over time (last 457 run(s)): `/home/runner/work/career-transition-job-scraper/career-transition-job-scraper/history/figures/skill_demand_trend.png`
+Skill demand over time (last 458 run(s)): `/home/runner/work/career-transition-job-scraper/career-transition-job-scraper/history/figures/skill_demand_trend.png`
