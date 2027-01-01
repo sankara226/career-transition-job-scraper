@@ -5937,3 +5937,22 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-31T23:03:13,"ai, data scientist, data science",mlops,1,14.3,7
 2026-12-31T23:03:13,"ai, data scientist, data science",regression,1,14.3,7
 2026-12-31T23:03:13,"ai, data scientist, data science",xgboost,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",leadership,4,57.1,7
+2027-01-01T04:59:57,"ai, data scientist, data science",llm,4,57.1,7
+2027-01-01T04:59:57,"ai, data scientist, data science",machine learning,3,42.9,7
+2027-01-01T04:59:57,"ai, data scientist, data science",collaboration,3,42.9,7
+2027-01-01T04:59:57,"ai, data scientist, data science",aws,3,42.9,7
+2027-01-01T04:59:57,"ai, data scientist, data science",kubernetes,2,28.6,7
+2027-01-01T04:59:57,"ai, data scientist, data science",docker,2,28.6,7
+2027-01-01T04:59:57,"ai, data scientist, data science",python,2,28.6,7
+2027-01-01T04:59:57,"ai, data scientist, data science",ci/cd,2,28.6,7
+2027-01-01T04:59:57,"ai, data scientist, data science",reinforcement learning,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",statistics,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",agile,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",java,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",javascript,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",azure,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",gcp,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",mlops,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",regression,1,14.3,7
+2027-01-01T04:59:57,"ai, data scientist, data science",xgboost,1,14.3,7
